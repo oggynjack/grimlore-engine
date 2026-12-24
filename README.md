@@ -6,10 +6,9 @@ Write a story in one text file. Get a finished 3D animated film: voices, acting,
 
 **Sample videos**
 
-| | |
-|---|---|
-| [Opening of "Kuan", with voices](docs/media/kuan_opening.mp4) (48 s) | [The whole episode on YouTube](https://youtu.be/0WMArx5xp4o) (8 min) |
-| ["Dastak", level high, before the voices are recorded](docs/media/dastak_high.mp4) (40 s) | [Its complete source](episodes/dastak.grim): 50 lines of text |
+- [Opening of "Kuan", with voices](docs/media/kuan_opening.mp4), 48 seconds
+- [The whole first episode of "Kuan" on YouTube](https://youtu.be/0WMArx5xp4o), 8 minutes
+- ["Dastak" at level high](docs/media/dastak_high.mp4), 40 seconds, before its voices are recorded. [Its complete source](episodes/dastak.grim) is 51 lines of text
 
 ## What you write, what you get
 
