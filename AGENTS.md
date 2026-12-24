@@ -1,0 +1,1 @@
+This folder is a tool that turns one text file into a finished 3D story film. Read `skills/grimlore/SKILL.md` and follow it. Change the engine's code only when you were asked to; then read `docs/ENGINE.md`.

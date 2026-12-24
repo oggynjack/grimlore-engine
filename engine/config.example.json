@@ -1,0 +1,7 @@
+{
+ "blender": "C:/Program Files/Blender Foundation/Blender 5.0/blender.exe",
+ "raea": "C:/Users/you/.raea/bin/raea.exe",
+ "level": "",
+ "jobs": 4,
+ "gpu_free_mb": 4200
+}

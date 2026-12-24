@@ -1,0 +1,51 @@
+# A one minute example. Try it without voices first:  python grimlore.py make ../episodes/dastak.grim --silent
+title: DASTAK
+part: A one minute story
+cast chhotu: model=boy voice=Leda | nine, curious, trusts his grandmother
+cast dadi: model=dadi voice=Gacrux | his grandmother, calm on the outside
+cast awaaz: voice=Leda | a voice outside the door, exactly like the boy
+
+== room night An old woman teaches a child the one rule of this house. She is not joking.
+@ dadi bed.a worry look=door
+@ chhotu bed.b calm look=dadi
+[two chhotu dadi push]
+DADI (low, controlled): रात को दस्तक हो, तो गिनना। | Raat ko dastak ho, toh ginna.
+[close chhotu]
+CHHOTU (whispered, curious): क्यों, दादी? | Kyun, Dadi?
+@ dadi look=chhotu
+[over chhotu dadi]
+DADI (slow, every word heavy): इंसान दो बार खटखटाता है। | Insaan do baar khatkhataata hai.
+[close dadi push]
+DADI (almost no voice): जो इंसान नहीं... वो तीन बार। | Jo insaan nahi... woh teen baar.
+~ 1.0
+
+== house night The yard is empty. Nobody came up the path.
+[wide push]
+! knock
+~ 1.6
+[insert door]
+! knock
+~ 1.8
+
+== room night They count. Two. It is only a person. Then the third one comes.
+@ dadi bed.a fear look=door
+@ chhotu bed.b fear look=door
+[mid chhotu]
+CHHOTU (whispered, relieved): दो... बस दो। | Do... bas do.
+[close dadi]
+~ 1.2
+! knock
+[eyes dadi]
+~ 1.6
+[insert door push]
+AWAAZ far (a child outside in the cold, close to crying): दादी... दरवाज़ा खोलो। | Dadi... darwaza kholo.
+[close chhotu]
+AWAAZ far (small, scared): मैं छोटू हूँ। मैं बाहर रह गया। | Main Chhotu hoon. Main bahar reh gaya.
+~ 1.0
+@ chhotu smile look=dadi
+@ dadi fear look=chhotu
+[eyes dadi]
+~ 1.6
+[close chhotu push]
+CHHOTU (soft, sweet, wrong): मत खोलना, दादी। | Mat kholna, Dadi.
+~ 1.8
